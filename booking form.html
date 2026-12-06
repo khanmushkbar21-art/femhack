@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BOOKING FORM MODAL -->
+<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="modal-content">
+        <button class="close" id="closeBooking" aria-label="Close booking form"></button>
+        <h2 id="bookingTitle">Book Your Service</h2>
+        <p class="form-intro">Fill in your details to confirm your booking.</p>
+
+        <form id="bookingForm">
+            <input type="hidden" id="providerId">
+
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" placeholder="Enter your name" required minlength="2">
+
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" placeholder="03XXXXXXXXX" pattern="03[0-9]{9}" required>
+
+            <label for="customerArea">Area</label>
+            <select id="customerArea" required>
+                <option value="">Select your area</option>
+                <option>Gulshan</option>
+                <option>Clifton</option>
+                <option>North Nazimabad</option>
+                <option>Defence</option>
+                <option>Johar</option>
+            </select>
+
+            <label for="bookingDate">Booking Date</label>
+            <input type="date" id="bookingDate" required>
+
+            <label for="bookingTime">Time Slot</label>
+            <select id="bookingTime" required>
+                <option value="">Select time</option>
+                <option>09:00 AM - 11:00 AM</option>
+                <option>11:00 AM - 01:00 PM</option>
+                <option>02:00 PM - 04:00 PM</option>
+                <option>04:00 PM - 06:00 PM</option>
+            </select>
+
+            <label for="bookingNotes">Additional Notes</label>
+            <textarea id="bookingNotes" placeholder="Any special instructions?"></textarea>
+
+            <p id="formMessage" role="alert"></p>
+            <button type="submit" class="primary-btn">Confirm Booking</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <a href="#" class="logo">Sah<span>ulat.</span></a>
+    <p>Making everyday services simple, safe and accessible.</p>
+    <p> 2026 Sahulat. All rights reserved.</p>
+</footer>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
